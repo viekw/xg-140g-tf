@@ -43,22 +43,8 @@
 2. 要用 U 盘 / 想加回某个插件：删掉配置里对应的 `# CONFIG_PACKAGE_xxx is not set` 行，
    并在 `diy-part2.sh` 的 `LEAN_PLUGINS=1` 分支里补 `=y`。
 
-## Release 4 个变体(强烈推荐 openclash和honk，openclash最简单好用，honk需要折腾一下)
-
-- openclash版 https://github.com/vernesong/OpenClash
-- dae版 https://github.com/daeuniverse/dae
-- honk版 采用404大佬的库 感谢大佬 https://github.com/QiuSimons/luci-app-honk
-- 啥都不带版
-
-注意，本hub编译的404大佬的honk自带v2ray的geoip/site库（/user/share/v2ray/），在honk启动时候加入变量引入使用。
 
 
 ### AN7583 带硬解AES功能，AN7581带软解
-
-## ☕ 赞赏支持
-
-固件为**免费开源**分享。如果您觉得好用，欢迎扫码支持一杯咖啡，让ZTB有动力持续维护、继续编译更新。
-
-<img src="docs/donate.png" alt="赞赏码" width="240"/>
 
 
